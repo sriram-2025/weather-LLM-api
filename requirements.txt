@@ -1,0 +1,8 @@
+requests==2.32.3
+uvicorn==0.40.0
+fastapi==0.128.0
+start ollama:
+run the API:
+open browser http://127.0.0.1:8000/docs
+Give prompt for example
+what is the weather in chennai?
